@@ -1,9 +1,10 @@
 import { useEffect, useState } from 'react'
-// Importa los datos personales y las habilidades desde portfolioData.js (luego añadir projects)
-import { profile, skills } from './data/portfolioData'
+// Importa los datos personales, habilidades y proyectos desde portfolioData.js
+import { profile, skills, projects } from './data/portfolioData'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Skills from './components/Skills'
+import ProjectCard from './components/ProjectCard'
 import Footer from './components/Footer'
 
 export default function App() {
@@ -27,6 +28,23 @@ export default function App() {
         <Hero profile={profile} />
         {/* Pasa el array skills a Skills para pintar las barras de progreso */}
         <Skills skills={skills} />
+
+        {/* Muestra la sección de proyectos con rejilla responsive */}
+        <section id="proyectos" className="py-5 bg-body-tertiary border-top">
+          <div className="container">
+            <span className="etiqueta">Mi trabajo</span>
+            <h2 className="h2 fw-bold mb-4">Proyectos</h2>
+
+            {/* Recorre projects y pinta 1 tarjeta por fila en móvil, 2 en tablet y 3 en escritorio */}
+            <div className="row g-4">
+              {projects.map((project) => (
+                <div className="col-12 col-md-6 col-lg-4" key={project.id}>
+                  <ProjectCard project={project} />
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
       </main>
 
       {/* Pasa profile al Footer para mostrar el email, las redes y el nombre */}
