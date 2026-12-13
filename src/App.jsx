@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
-// Importa los datos personales desde portfolioData.js
-import { profile } from './data/portfolioData'
+// Importa los datos personales y las habilidades desde portfolioData.js (luego añadir projects)
+import { profile, skills } from './data/portfolioData'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import Skills from './components/Skills'
 import Footer from './components/Footer'
 
 export default function App() {
@@ -24,6 +25,8 @@ export default function App() {
       <main className="flex-grow-1">
         {/* Pasa el objeto profile a Hero como prop */}
         <Hero profile={profile} />
+        {/* Pasa el array skills a Skills para pintar las barras de progreso */}
+        <Skills skills={skills} />
       </main>
 
       {/* Pasa profile al Footer para mostrar el email, las redes y el nombre */}
