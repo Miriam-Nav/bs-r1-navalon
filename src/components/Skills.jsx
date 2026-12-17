@@ -3,7 +3,7 @@ export default function Skills({ skills }) {
   return (
     <section id="habilidades" className="py-5">
       <div className="container">
-        {/* Muestra la etiqueta y el título de la sección */}
+        {/* Etiqueta y título de la sección */}
         <span className="etiqueta">Lo que sé hacer</span>
         <h2 className="h2 fw-bold mb-4">Habilidades</h2>
 
@@ -11,7 +11,7 @@ export default function Skills({ skills }) {
         <div className="row g-4">
           {skills.map((skill) => (
             <div className="col-12 col-md-6" key={skill.id}>
-              {/* Muestra el nombre a la izquierda y el porcentaje a la derecha */}
+              {/* Nombre a la izquierda y porcentaje a la derecha */}
               <div className="d-flex justify-content-between mb-2">
                 <span className="fw-medium">{skill.name}</span>
                 <span className="text-body-secondary small">{skill.level}%</span>

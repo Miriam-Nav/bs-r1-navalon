@@ -9,7 +9,7 @@ export default function Footer({ profile }) {
                 <div className="row justify-content-center">
                     <div className="col-12 col-lg-10">
                         <div className="row align-items-center g-4">
-                            {/* Muestra el texto de contacto */}
+                            {/* Texto de contacto */}
                             <div className="col-12 col-md-7">
                                 <h2 className="h5 fw-semibold mb-2">Contacto</h2>
                                 <p className="text-body-secondary small mb-0">
@@ -17,7 +17,7 @@ export default function Footer({ profile }) {
                                 </p>
                             </div>
 
-                            {/* Muestra los botones de email y redes sociales */}
+                            {/* Botones de email y redes sociales */}
                             <div className="col-12 col-md-5 d-flex flex-wrap gap-2 justify-content-md-end">
                                 <a
                                     href={`mailto:${profile.email}`}
@@ -46,7 +46,7 @@ export default function Footer({ profile }) {
 
                         <hr className="my-4" />
 
-                        {/* Muestra el año actual y el nombre */}
+                        {/* Año actual y nombre */}
                         <p className="text-body-secondary small mb-0">
                             © {currentYear} {profile.name}
                         </p>

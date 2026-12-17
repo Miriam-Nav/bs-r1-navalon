@@ -29,7 +29,7 @@ export default function App() {
         {/* Pasa el array skills a Skills para pintar las barras de progreso */}
         <Skills skills={skills} />
 
-        {/* Muestra la sección de proyectos con rejilla responsive */}
+        {/* Sección de proyectos con rejilla responsive */}
         <section id="proyectos" className="py-5 bg-body-tertiary border-top">
           <div className="container">
             <span className="etiqueta">Mi trabajo</span>

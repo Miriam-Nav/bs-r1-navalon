@@ -4,12 +4,12 @@ export default function Navbar({ darkMode, onToggleTheme }) {
         // Fija la barra arriba al hacer scroll
         <nav className="navbar navbar-expand-lg bg-body border-bottom shadow-sm sticky-top py-3">
             <div className="container">
-                {/* Muestra el nombre/logo y vuelve al inicio al pulsar */}
+                {/* Nombre y enlace al inicio */}
                 <a className="navbar-brand fw-bold text-primary" href="#inicio">
                     Miriam.dev
                 </a>
 
-                {/* Muestra el botón hamburguesa en móvil para abrir y cerrar el menú */}
+                {/* Botón hamburguesa en móvil */}
                 <button
                     className="navbar-toggler border-0"
                     type="button"

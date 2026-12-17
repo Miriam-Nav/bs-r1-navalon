@@ -11,7 +11,7 @@ export default function Hero({ profile }) {
     return (
         <header id="inicio" className="cabecera py-5">
             <div className="container py-2">
-                    {/* Muestra el rol y el nombre encima de la foto y la presentación */}
+                    {/* Rol y nombre encima de la foto y la presentación */}
                     <div className="mb-4">
                         <span className="etiqueta">{profile.role}</span>
                         <h1 className="display-5 fw-bold mb-0">{profile.name}</h1>
@@ -19,7 +19,7 @@ export default function Hero({ profile }) {
 
                     <div className="row g-5 align-items-center">
 
-                        {/* Muestra la foto y la barra roja con los iconos de redes */}
+                        {/* Foto y barra roja con iconos de redes */}
                         <div className="col-12 col-md-5">
                             <img
                                 src={profile.photo}
@@ -39,7 +39,7 @@ export default function Hero({ profile }) {
                             </div>
                         </div>
 
-                        {/* Muestra la presentación, los datos rápidos y los botones */}
+                        {/* Presentación, datos rápidos y botones */}
                         <div id="sobre-mi" className="col-12 col-md-7">
 
                             <p className="text-body-secondary fs-5 mb-4">{profile.bio}</p>
